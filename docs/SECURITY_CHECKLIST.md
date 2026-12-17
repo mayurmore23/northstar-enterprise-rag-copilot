@@ -1,0 +1,12 @@
+# Security checklist before production
+- [ ] Implement CSRF tokens / origin-bound mutation protection for cookie auth.
+- [ ] Restrict upload MIME types by file signature, not extension alone.
+- [ ] Add antivirus scanning and content-disarm/reconstruction.
+- [ ] Store uploads in private object storage; enforce quotas and retention.
+- [ ] Add tenant/organization model and scope every query by tenant.
+- [ ] Add admin invitation/bootstrap workflow with break-glass controls.
+- [ ] Add refresh-token reuse detection and session management UI.
+- [ ] Add account lockout, IP/device risk controls and audit alerting.
+- [ ] Add robust tests, SAST/dependency scanning and security review.
+- [ ] Configure HTTPS, secure cookies, secrets manager and backups.
+- [ ] Add durable job queue for SLA and notification delivery.
