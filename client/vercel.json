@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://northstar-enterprise-rag-copilot.onrender.com/api/:path*"
+    }
+  ]
+}
